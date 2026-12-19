@@ -1,8 +1,8 @@
 <h1 align="center">Willian Lobato</h1>
 
 <p align="center">
-  Pós-graduando em Engenharia de Software · Python • Java • SQL • IA<br>
-  Transição de carreira: ~5 anos em TI + ~7 anos no mercado financeiro
+  <b>Desenvolvedor de Software em formação · Python • Java • SQL • IA</b><br>
+  ~5 anos em TI + ~7 anos no mercado financeiro
 </p>
 
 <p align="center">
@@ -13,36 +13,68 @@
 
 ---
 
-## Resumo
-
-- **Quem sou:** desenvolvedor em transição, unindo Engenharia de Software e experiência real em operação financeira e TI.
-- **Stack:** Python, Java, SQL, Pandas, NumPy, Docker, Git (versões: `[A CONFIRMAR]`).
-- **Foco atual:** back-end, dados, IA aplicada e automação.
-- **Diferencial:** entendo a regra de negócio e a dor do usuário antes de escolher ferramenta ou escrever código.
+- **Problema que resolvo:** transformar regras de negócio e dores reais de operação em soluções de software, dados e automação.
+- **Stack:** Python, Java, SQL, Git, Docker. Versões: `[A CONFIRMAR]`.
+- **Como rodar:** perfil sem aplicação executável. Veja os projetos abaixo.
+- **Resultado:** carteiras de até 3.000 cooperados no mercado financeiro, TOP 15 individual na cooperativa e TOP 3 na agência.
 
 ---
 
-## Sobre mim
+## Visão geral
 
-| Área | Experiência |
+Combino Engenharia de Software e TI com experiência no mercado financeiro. Meu ponto de partida é entender a regra de negócio e a dor do usuário antes de escolher ferramenta ou escrever código.
+
+### Experiência
+
+| Área | Atuação |
 | :--- | :--- |
-| 💻 **TI (~5 anos)** | Suporte e Analista de Sistemas no Grupo Móveis Romera: resolução de incidentes, implantação e homologação de sistemas, levantamento de requisitos, documentação técnica e liderança de pequenas equipes. |
-| 🏦 **Mercado financeiro (~7 anos)** | Sicredi e Sicoob, do administrativo à gerência de relacionamento PF e PJ. Carteiras de até **3.000 cooperados**, com foco em crédito, indicadores e performance (**TOP 15** individual na cooperativa e **TOP 3** na agência). |
-| 🎓 **Formação** | Pós-graduando em Engenharia de Software e Arquitetura de Sistemas (UniCesumar) · Graduado em Análise e Desenvolvimento de Sistemas (UNOPAR) · Graduando em Ciências Contábeis (UniCesumar). |
+| 💻 **TI (~5 anos)** | Analista de Sistemas e Suporte no Grupo Móveis Romera: incidentes, implantação e homologação de sistemas, levantamento de requisitos, documentação técnica e liderança de pequenas equipes. |
+| 🏦 **Mercado financeiro (~7 anos)** | Sicredi e Sicoob, do administrativo à gerência de relacionamento PF e PJ: crédito, indicadores, metas e carteiras de até 3.000 cooperados. |
 
-> "Entender a regra de negócio e a dor do usuário vem antes de escolher a ferramenta ou escrever código."
+### Formação
+
+- Pós-graduando em **Engenharia de Software e Arquitetura de Sistemas**, UniCesumar
+- **Análise e Desenvolvimento de Sistemas**, UNOPAR
+- Graduando em **Ciências Contábeis**, UniCesumar
 
 ---
 
 ## Stack
 
-**Linguagens, back-end e dados**
+**Linguagens e desenvolvimento**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![Git](https://img.shields.io/b
+
+**Dados e BI**
+
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
+
+**Ferramentas, automação e IA**
+
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![CrewAI](https://img.shields.io/badge/CrewAI-FF5A50?style=flat-square)
+![GitHub Copilot](https://img.shields.io/badge/GitHub_Copilot-000000?style=flat-square&logo=githubcopilot&logoColor=white)
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
+
+> Cada tecnologia listada indica contato, estudo ou uso em projetos, não necessariamente domínio profissional.
+
+### Foco atual
+
+- **Engenharia de Software:** requisitos (RF/RNF, FURPS+), UML, casos de uso, POO e arquitetura
+- **Back-end e dados:** Python e Java, SQL, Pandas e NumPy, Docker
+- **IA e automação:** agentes inteligentes, automação de fluxos e desenvolvimento assistido por IA
+- **Inglês técnico:** bolsista Santander Open Academy / British Council
+
+---
+
+## Projetos em destaque
+
+| Projeto | Objetivo
