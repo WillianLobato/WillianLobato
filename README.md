@@ -1,39 +1,61 @@
-<h1 align="center">Olá, eu sou o Willian Lobato 👋</h1>
+<h1 align="center">Willian Lobato</h1>
 
 <p align="center">
-  <b>Pós-graduando em Engenheira de Software | Python • Java • SQL • IA</b><br>
-  Transição de carreira com ~5 anos em TECH, ~7 anos em Instituição Financeira.
+  <b>Desenvolvedor de Software em formação · Python • Java • SQL • IA</b><br>
+  Pós-graduando em Engenharia de Software e Arquitetura de Sistemas<br>
+  ~5 anos em TI + ~7 anos no mercado financeiro
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/willianlobato/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn">
-  </a>
-  <a href="https://github.com/WillianLobato">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub">
-  </a>
-  <a href="https://www.instagram.com/lobato.willian/">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram">
-  </a>
+  <a href="https://www.linkedin.com/in/willianlobato/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://github.com/WillianLobato"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"></a>
+  <a href="https://www.instagram.com/lobato.willian/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram"></a>
 </p>
 
 ---
 
-## 👨‍💻 Sobre mim
+## Resumo
 
-Uno base técnica em **Engenharia de Software e TI** com experiência prática no **mercado financeiro** para construir soluções que resolvem problemas reais de operação e negócio.
-
-- **💻 ~5 anos em TI:** atuação como Suporte e Analista de Sistemas (Grupo Móveis Romera), com foco em resolução de incidentes, implantação e homologação de sistemas, levantamento de requisitos, documentação técnica e liderança de pequenas equipes.
-- **🏦 ~7 anos no mercado financeiro:** trajetória nas cooperativas **Sicredi** e **Sicoob** (do administrativo à gerência de relacionamento PF e PJ), gerenciando carteiras de até **3.000 cooperados** com foco em crédito, indicadores e performance comercial (TOP 15 individual na cooperativa e TOP 3 na agência).
-- **🎓 Formação:** Pós-graduando em **Engenharia de Software e Arquitetura de Sistemas** (UniCesumar) • Graduado em **Análise e Desenvolvimento de Sistemas** (UNOPAR) • Graduando em **Ciências Contábeis** (UniCesumar).
+- **O que faço:** construo soluções de software, dados e automação a partir de problemas reais de operação e negócio.
+- **Stack:** Python, Java, SQL, Pandas, NumPy, Docker, Git. Versões: `[A CONFIRMAR]`.
+- **Onde ver meu código:** [estudos-cursos-formacoes](https://github.com/WillianLobato/estudos-cursos-formacoes) e os projetos em destaque abaixo.
+- **Resultado anterior:** carteiras de até 3.000 cooperados no mercado financeiro, TOP 15 individual na cooperativa e TOP 3 na agência.
 
 > *"Entender a regra de negócio e a dor do usuário vem antes de escolher a ferramenta ou escrever código."*
 
 ---
 
-## 🚀 Stack e Frentes de Estudo
+## Trajetória
 
-### Linguagens, Back-end e Dados
+| Área | Atuação |
+| :--- | :--- |
+| 💻 **TI (~5 anos)** | Suporte e Analista de Sistemas no Grupo Móveis Romera: incidentes, implantação e homologação de sistemas, levantamento de requisitos, documentação técnica e liderança de pequenas equipes. |
+| 🏦 **Mercado financeiro (~7 anos)** | Sicredi e Sicoob, do administrativo à gerência de relacionamento PF e PJ, com foco em crédito, indicadores e performance comercial. |
+
+**Formação**
+
+- Pós-graduando em **Engenharia de Software e Arquitetura de Sistemas**, UniCesumar
+- Graduado em **Análise e Desenvolvimento de Sistemas**, UNOPAR
+- Graduando em **Ciências Contábeis**, UniCesumar
+
+---
+
+## Projetos em destaque
+
+| Projeto | Problema que resolve | Tecnologias | Status |
+| :--- | :--- | :--- | :--- |
+| [**estudos-cursos-formacoes**](https://github.com/WillianLobato/estudos-cursos-formacoes) | Exercícios, algoritmos, modelagem e anotações de bootcamps e trilhas técnicas | Python, Git, Copilot | ✅ Ativo |
+| **Controle Financeiro Pessoal** | App CLI para registrar receitas e despesas, calcular saldo e gerar resumos financeiros | Python | 🚧 Em evolução |
+| **Gestão de Carteira e Cobrança** | Protótipo para gerentes monitorarem inadimplência e identificarem oportunidades de cross-sell | Python, análise de dados | 🚧 Em evolução |
+
+Links dos dois últimos projetos: `[A CONFIRMAR]`
+
+---
+
+## Stack
+
+**Linguagens, back-end e dados**
+
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
@@ -45,43 +67,49 @@ Uno base técnica em **Engenharia de Software e TI** com experiência prática n
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 
-### IA, Automação e BI
+**IA, automação e BI**
+
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
 ![CrewAI](https://img.shields.io/badge/CrewAI-FF5A50?style=flat-square)
 ![GitHub Copilot](https://img.shields.io/badge/GitHub_Copilot-000000?style=flat-square&logo=githubcopilot&logoColor=white)
 ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
 
-### Foco atual
-- **Engenharia de Software e Arquitetura:** levantamento e especificação de requisitos (RF/RNF e FURPS+), modelagem **UML**, documentação de casos de uso, Programação Orientada a Objetos (POO) e boas práticas de arquitetura.
-- **Back-end e Engenharia de Dados:** desenvolvimento em Python e Java, manipulação e análise de dados (Pandas e NumPy), modelagem SQL e conteinerização com Docker.
-- **IA Aplicada e Automação:** criação de agentes inteligentes, automação de fluxos e desenvolvimento assistido por IA.
-- **Idiomas:** evolução contínua em inglês técnico (bolsista Santander Open Academy / British Council).
+> Cada tecnologia indica contato, estudo ou uso em projetos, não necessariamente domínio profissional.
 
 ---
 
-## 📂 Projetos e Repositórios em Destaque
+## Foco atual
 
-| Projeto / Repositório | Problema que resolve / Objetivo | Tecnologias | Status |
-| :--- | :--- | :--- | :--- |
-| **[estudos-cursos-formacoes](https://github.com/WillianLobato/estudos-cursos-formacoes)** | Repositório estruturado com exercícios práticos, algoritmos, modelagem e anotações de bootcamps e trilhas técnicas | Python, Git, Copilot | ✅ Ativo |
-| **Controle Financeiro Pessoal** | Aplicação CLI para registro de receitas/despesas, cálculo de saldo e geração de resumos financeiros | Python | 🚧 Em evolução |
-| **Gestão de Carteira e Cobrança** | Protótipo para apoiar gerentes no monitoramento de inadimplência e identificação de oportunidades de cross-sell | Python, Análise de Dados | 🚧 Em evolução |
-
----
-
-## 🏅 Certificações e Qualificações
-
-- **Engenharia de Software & Fundamentos Web** — Ciclo de desenvolvimento, Requisitos (FURPS+), UML, POO, HTML5 e CSS3
-- **Google AI Professional Certificate** — Coursera
-- **Certificação Profissional ANBIMA (CPA)** — Mercado Financeiro
-- **Formação Python Fundamentals & Fundamentos de IA** — DIO
-- **Formação GitHub Certification** — DIO
+- **Engenharia de Software e Arquitetura:** requisitos (RF/RNF, FURPS+), UML, casos de uso, POO e boas práticas de arquitetura
+- **Back-end e dados:** Python e Java, Pandas e NumPy, modelagem SQL e Docker
+- **IA aplicada e automação:** agentes inteligentes, automação de fluxos e desenvolvimento assistido por IA
+- **Inglês técnico:** bolsista Santander Open Academy / British Council
 
 ---
 
-## 🤝 Vamos conversar?
+## Certificações
 
-Aberto a oportunidades em **Engenharia de Software, Desenvolvimento Back-end, Análise de Sistemas, Dados ou IA** (presencial/híbrido na região de **Arapongas, Londrina e Maringá - PR**, ou **100% remoto**).
+- Google AI Professional Certificate (Coursera)
+- Certificação Profissional ANBIMA (CPA)
+- Python Fundamentals e Fundamentos de IA (DIO)
+- GitHub Certification (DIO)
+- Engenharia de Software e Fundamentos Web (ciclo de desenvolvimento, FURPS+, UML, POO, HTML5, CSS3)
 
-- 📍 **Localização:** Arapongas — PR
-- 💼 **LinkedIn:** [linkedin.com/in/willianlobato](https://www.linkedin.com/in/willianlobato/)
+---
+
+## Contato
+
+Aberto a oportunidades em **Engenharia de Software, Back-end, Análise de Sistemas, Dados ou IA**: presencial/híbrido em Arapongas, Londrina e Maringá (PR), ou **100% remoto**.
+
+- 📍 Arapongas, PR
+- 💼 [linkedin.com/in/willianlobato](https://www.linkedin.com/in/willianlobato/)
+- 💻 [github.com/WillianLobato](https://github.com/WillianLobato)
+
+---
+
+<details>
+<summary><b>Sobre este repositório</b></summary>
+
+Este é um README de perfil, sem aplicação para instalar ou executar. Pré-requisitos, variáveis de ambiente, testes e regras de contribuição ficam no README de cada projeto. Sugestões e correções para este perfil podem ser enviadas por issue.
+
+</details>
